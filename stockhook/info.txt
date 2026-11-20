@@ -1,0 +1,29 @@
+[ID:stockhook]
+[NUMERIC_VERSION:2]
+[DISPLAYED_VERSION:1.0.1]
+[EARLIEST_COMPATIBLE_NUMERIC_VERSION:1]
+[EARLIEST_COMPATIBLE_DISPLAYED_VERSION:1.0.0]
+[AUTHOR:grungeisdead]
+[NAME:Stockhook]
+[DESCRIPTION:Stockpile settings for the items mods add. Refinish Metal carries a copy built in.]
+[STEAM_TITLE:Stockhook]
+
+[STEAM_TAG:mod]
+[STEAM_TAG:stockpile]
+[STEAM_TAG:utility]
+[STEAM_TAG:qol]
+[STEAM_TAG:ui]
+[STEAM_TAG:compatibility]
+[STEAM_TAG:rawless]
+
+[STEAM_DESCRIPTION:
+
+=================================
+CHANGELOG v1.0.1: RM 4.1 WORLDS
+=================================
+
+- Fixed both copies of Stockhook running in a world with Refinish Metal 4.1.x, whose built-in copy never stands down. Stockhook now stands down in those worlds and leaves the job to RM 4.1.x's copy. With RM 4.2 and later nothing changes: RM's copy stands down and this mod runs.
+
+]
+
+[STEAM_FILE_ID:3838773120]
